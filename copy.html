@@ -7,10 +7,28 @@
     <title>CopyPaste</title>
   </head>
   <body>
-    <main>
+    
       <h1>Copy the given URL</h1>
-      <p>Start building your page here.</p>
-    </main>
+     <input type="text" value="https://ps50yt.github.io/linux/linux.main.html" id="myInput">
+<button onclick="myFunction()">Copy text</button>
+
+<script>
+function myFunction() {
+  // Get the text field
+  var copyText = document.getElementById("myInput");
+
+  // Select the text field
+  copyText.select();
+  copyText.setSelectionRange(0, 99999); // For mobile devices
+
+  // Copy the text inside the text field
+  navigator.clipboard.writeText(copyText.value);
+  
+  // Alert the copied text
+  alert("Copied the text: " + copyText.value);
+}
+</script>
+   
 
     <script src="./script.js" defer></script>
   </body>
